@@ -1,1 +1,1 @@
-# dropshipping.github.com
+# dropshipping
